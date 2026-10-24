@@ -38,12 +38,12 @@ My background is **backend development** (Elixir/OTP, Domain Driven Design, modu
 <!-- BLOG-POST-LIST:START -->
 - [Customize outputs with Inspect protocol](https://bartoszgorka.com/customize-outputs-inspect-protocol)
 - [Features of well-prepared tests](https://bartoszgorka.com/features-well-prepared-tests)
-- [Use GitHub discussion to have comments on your Jekyll blog](https://bartoszgorka.com/github-discussion-comments-for-jekyll-blog)
+- [Use GitHub discussion to have comments on your Jekyll blog](https://bartoszgorka.com/github-discussion-comments-for-jekyll-blog)
 - [TIL: Using phash2 for data partitioning](https://bartoszgorka.com/using-phash2-data-partitioning)
 - [Tech Companies Layoffs](https://bartoszgorka.com/tech-companies-layoffs)
 - [TIL: Only one server will run your migrations](https://bartoszgorka.com/ecto-migration-executed-once)
-- [Refactoring is the key to success](https://bartoszgorka.com/refactoring-key-to-success)
+- [Refactoring is the key to success](https://bartoszgorka.com/refactoring-key-to-success)
 - [TIL: Regex with name bindings](https://bartoszgorka.com/regex-with-name-bindings)
-- [Should Team Lead continue to code?](https://bartoszgorka.com/team-lead-continue-to-code)
+- [Should Team Lead continue to code?](https://bartoszgorka.com/team-lead-continue-to-code)
 - [Take care of your health](https://bartoszgorka.com/take-care-of-your-health)
 <!-- BLOG-POST-LIST:END -->
