@@ -1,18 +1,36 @@
 name: Latest blog post workflow
+
 on:
   schedule:
-    - cron: '0 * * * *'
+    # Once a day, 06:00 UTC. The action commits a keep-alive change when
+    # nothing new was published, so GitHub does not disable the schedule.
+    - cron: '0 6 * * *'
   workflow_dispatch:
+
+# Default: no permissions for any job.
+permissions: {}
+
+concurrency:
+  group: ${{ github.workflow }}
+  cancel-in-progress: false
 
 jobs:
   update-readme-with-blog:
     name: Update this repo's README with latest blog posts
     runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write # the action commits the updated README
     steps:
       - name: Checkout
-        uses: actions/checkout@v2
-      - name: Pull in dev.to posts
-        uses: gautamkrishnar/blog-post-workflow@master
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: true # required so the action can push
+          fetch-depth: 1
+
+      - name: Pull in blog posts from bartoszgorka.com
+        uses: gautamkrishnar/blog-post-workflow@f177491c77670f150ab4e9b9890254d8eba4164b # v1.9.7
         with:
           max_post_count: 10
-          feed_list: "https://bartoszgorka.com/atom.xml"
+          feed_list: 'https://bartoszgorka.com/atom.xml'
+          commit_message: 'docs: update latest blog posts'
